@@ -22,7 +22,7 @@ about:
       text: "{{< fa brands google-scholar >}} Scholar"
       href: https://scholar.google.com/citations?hl=en&user=i0GQDOkAAAAJ 
     - icon: bluesky 
-      text: "{{< fa brands bluesky >}} Bluesky"
+      text: "Bluesky"
       href: https://bsky.app/profile/eleanorjackson.com
     - icon: envelope 
       text: Email
