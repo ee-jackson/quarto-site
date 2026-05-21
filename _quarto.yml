@@ -24,7 +24,7 @@ website:
       {{< fa regular copyright >}} Eleanor Jackson, 2025
       
     right: |
-      <a href="https://github.com/ee-jackson/quarto-site" title="source code">{{< fa regular code >}}</a>
+      <a href="https://github.com/ee-jackson/quarto-site" title="source code">{{< fa code >}}</a>
 format:
   html:
     theme: custom.css

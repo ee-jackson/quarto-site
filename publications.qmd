@@ -10,7 +10,11 @@ The BES Data and Code Hackathon Group[^1] (2026). Data- and code-archiving in th
 
 ## Peer-reviewed publications
 
+### 2026 
+
 Toby D. Jackson, Lucy V.J. Beese, Andy Hector, **Eleanor E. Jackson**, Michael O’Brien, Gianluca Cerullo, David A. Coomes, David F.R.P. Burslem, Fabian J. Fischer, Christopher D. Philipson, Elia Godoong, Charissa Wong, Martin Svátek, Michele Dalponte, Wan Shafrina Wan Mohd Jaafar, Tommaso Jucker (2026). Liana cutting accelerates the structural recovery of once-logged tropical forests at a fraction of the cost of tree planting. *Current Biology.* <br> [{{< fa file-pdf >}} PDF](https://www.cell.com/current-biology/pdfExtended/S0960-9822(26)00526-9) · [{{< fa link >}} DOI](https://doi.org/10.1016/j.cub.2026.04.056) · [{{< fa code >}} code](https://doi.org/10.5281/zenodo.19692749) · [{{< fa database >}} data](https://doi.org/10.5281/zenodo.14917551) <br>
+
+### 2025
 
 L. Crowley, P. Mulhair, O.T. Lewis, P.W.H. Holland, T. Hesselberg, L.R. Cole, C.N. Hackforth, P. Waring, S. Falk, **E.E. Jackson,** S. Gripenberg, E. Eatough, T. Lander, C.A.L. Dahlsjö, B.C. Sheldon, D. Linton, C. Lamberth, A. Raulo (2025). Changes in the Fauna. In *Wytham Woods: How a Landscape Works.* K. J. Kirby. pp. 141—175. Oxford University Press.
 
@@ -18,11 +22,21 @@ L. Crowley, P. Mulhair, O.T. Lewis, P.W.H. Holland, T. Hesselberg, L.R. Cole, C.
 
 Rebecca Spake, **Eleanor E. Jackson**, James M. Bullock, Emma Gardener, Elizabeth Tipton, Matthew Grainger, C. Patrick Doncaster (2025). Precision ecology for targeted conservation action. *Nature Ecology & Evolution.*<br> [{{< fa file-pdf >}} PDF](https://rdcu.be/eoaR4) · [{{< fa link >}} DOI](https://doi.org/10.1038/s41559-025-02733-4) <br>
 
+### 2024
+
+**Eleanor E. Jackson** (2024). Conspecific density and the reproductive ecology of trees -- implications for species coexistence. PhD thesis, University of Reading.<br> [{{< fa file-pdf >}} PDF](https://centaur.reading.ac.uk/119733/1/JACKSON_Thesis.pdf) · [{{< fa link >}} DOI](https://doi.org/10.48683/1926.00119733) <br>
+
+### 2023
+
 The Herbivory Variability Network[^2] (2023). Plant size, latitude, and phylogeny explain within-population variability in herbivory. *Science.*<br> [{{< fa file-pdf >}} PDF](http://herbvar.org/products/herbvar-et-al-2023-science.pdf) · [{{< fa link >}} DOI](https://doi.org/10.1126/science.adh8830) · [{{< fa code >}} code](https://doi.org/10.5281/zenodo.8133118) · [{{< fa database >}} data](https://doi.org/10.5061/dryad.44j0zpckm) <br>
+
+### 2022
 
 Josianne Lachapelle, Elvire Bestion, **Eleanor E. Jackson**, C.-Elisa Schaum (2022). Presence of a resident species aids invader evolution. *Limnology and Oceanography.*<br> [{{< fa file-pdf >}} PDF](https://aslopubs.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/lno.12200?download=false) · [{{< fa link >}} DOI](https://doi.org/10.1002/lno.12200) · [{{< fa code >}} code](https://doi.org/10.5281/zenodo.6884040) · [{{< fa database >}} data](https://doi.org/10.5281/zenodo.6884040) <br>
 
 **Eleanor E. Jackson**, S. Joseph Wright, Osvaldo Calderón, James M. Bullock, Tom H. Oliver, Sofia Gripenberg (2022). Pre‐dispersal seed predation could help explain premature fruit drop in a tropical forest. *Journal of Ecology.*<br> [{{< fa file-pdf >}} PDF](https://besjournals.onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2745.13867?download=false) · [{{< fa link >}} DOI](https://doi.org/10.1111/1365-2745.13867) · [{{< fa code >}} code](https://doi.org/10.5281/zenodo.5767680) · [{{< fa database >}} data](https://doi.org/10.5061/dryad.4mw6m909j) <br>
+
+### 2021
 
 **Eleanor E. Jackson**, Ian Hawes, Anne D. Jungblut (2021). 16S rRNA gene and 18S rRNA gene diversity in microbial mat communities in meltwater ponds on the McMurdo Ice Shelf, Antarctica. *Polar Biology.* <br> [{{< fa file-pdf >}} PDF](https://link.springer.com/content/pdf/10.1007/s00300-021-02843-2.pdf) · [{{< fa link >}} DOI](https://doi.org/10.1007/s00300-021-02843-2) <br>
 
