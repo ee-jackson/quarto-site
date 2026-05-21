@@ -21,7 +21,8 @@ website:
         text: Publications
   page-footer:
     left: |
-      {{< fa regular copyright >}} Eleanor Jackson, 2025
+      {{< fa regular copyright >}} Eleanor Jackson, <script>document.write(/\d{4}/.exec(Date())[0])</script>
+
       
     right: |
       <a href="https://github.com/ee-jackson/quarto-site" title="source code">{{< fa code >}}</a>
