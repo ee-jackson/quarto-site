@@ -1,6 +1,6 @@
 ---
 title: "Dr. Eleanor E. Jackson"
-subtitle: "Postdoctoral Researcher, Department of Biology, University of Oxford"
+subtitle: "Junior Research Fellow, St Anne's College, University of Oxford"
 pagetitle: "Eleanor Jackson"
 aliases:
   - about.html
@@ -26,17 +26,15 @@ about:
       href: https://bsky.app/profile/eleanorjackson.com
     - icon: envelope 
       text: Email
-      href: mailto:eleanor.jackson@biology.ox.ac.uk
+      href: mailto:eleanor.jackson@st-annes.ox.ac.uk
 ---
 
-Hello! I'm a research scientist [at the University of Oxford](https://www.biology.ox.ac.uk/people/eleanor-jackson), where I study how tree diversity influences aboveground biomass recovery in logged tropical forests.
+Hello! I'm an ecologist and [Junior Research Fellow at St Anne's College, University of Oxford](https://www.st-annes.ox.ac.uk/cpt_people/jackson-eleanor/). My research lies at the intersection of quantitative and community ecology, where I use mathematical and statistical approaches to understand the processes shaping ecological communities, with a particular focus on tropical forests.
 
-I hold a PhD from the _Quantitative Modelling in Ecology and Evolution_ NERC CDT at the University of Reading, a MRes in _Biodiversity, Evolution and Conservation_ from University College London and a BSc in _Zoology_ from the University of Exeter.
+I'm especially interested in **how interactions between plants and their natural enemies influence tree reproduction, recruitment and survival, and contribute to species coexistence.** A central focus of my current research is *conspecific density dependence*, where tree survival, growth or reproduction is influenced by the local density of individuals of the same species. I'm interested in how density-dependent processes operating at different life stages might interact or accumulate over time, and what this means for tree population dynamics and tropical forest diversity.
 
-Broadly, my interests lie in quantitative and community ecology -- utilising maths and statistics to understand how species interact and coexist. I'm particularly excited by:
+My research has also explored **the dynamics and recovery of tropical forests following selective logging.** During my postdoctoral work, I investigated forest regeneration and restoration, drawing on long-term ecological experiments and monitoring data from Malaysian Borneo.
 
-- Tropical forests
-- Interactions between plants & their natural enemies
-- Species coexistence and conspecific density-dependence
-- Complex ecological data and Bayesian modelling
-- Open & reproducible science
+My work combines field-based ecological data and long-term monitoring with quantitative modelling, particularly **Bayesian statistical approaches.** My research has also explored causal inference and predictive modelling in applied ecology, including their potential to inform conservation and management decisions. I'm committed to open and reproducible science, and to making ecological research and its underlying data and code more accessible.
+
+Before joining St Anne's, I held postdoctoral research positions at the Universities of Oxford and Reading. I completed my PhD at the University of Reading, an MRes at University College London, and a BSc at the University of Exeter.

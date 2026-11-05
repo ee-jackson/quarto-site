@@ -4,7 +4,7 @@ title: "Publications"
 
 ## Preprints
 
-**Eleanor E. Jackson**, Tord Snäll, Emma Gardner, James M. Bullock, Rebecca Spake (2025). Towards causal predictions of site-specific management effects in applied ecology. *EcoEvoRxiv.*<br> [{{< fa file-pdf >}} PDF](https://ecoevorxiv.org/repository/object/9335/download/20248/) · [{{< fa link >}} DOI](https://doi.org/10.32942/X2KK95) · [{{< fa code >}} code](https://doi.org/10.5281/zenodo.13269917) · [{{< fa database >}} data](https://doi.org/10.5281/zenodo.13269917) <br>
+**Eleanor E. Jackson**, Tord Snäll, Emma Gardner, James M. Bullock, Rebecca Spake (2025). Towards causal predictions of site-specific management effects in applied ecology. *EcoEvoRxiv.*<br> [{{< fa file-pdf >}} PDF](https://ecoevorxiv.org/repository/object/9335/download/24798/) · [{{< fa link >}} DOI](https://doi.org/10.32942/X2KK95) · [{{< fa code >}} code](https://doi.org/10.5281/zenodo.13269917) · [{{< fa database >}} data](https://doi.org/10.5281/zenodo.13269917) <br>
 
 ## Peer-reviewed publications
 
