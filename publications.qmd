@@ -4,13 +4,13 @@ title: "Publications"
 
 ## Preprints
 
-**Eleanor E. Jackson**, Tord Snäll, Emma Gardner, James M. Bullock, Rebecca Spake (2025). Towards causal predictions of site-specific management effects in applied ecology. *EcoEvoRxiv.*<br> [{{< fa file-pdf >}} PDF](https://ecoevorxiv.org/repository/object/9335/download/24798/) · [{{< fa link >}} DOI](https://doi.org/10.32942/X2KK95) · [{{< fa code >}} code](https://doi.org/10.5281/zenodo.13269917) · [{{< fa database >}} data](https://doi.org/10.5281/zenodo.13269917) <br>
+**Eleanor E. Jackson**, Tord Snäll, Emma Gardner, James M. Bullock, Rebecca Spake (2025). Towards causal predictions of site-specific management effects in applied ecology. *EcoEvoRxiv.*<br> [{{< fa file-pdf >}} PDF](https://ecoevorxiv.org/repository/view/9335/pdf/?file=/repository/object/9335/download/24798/) · [{{< fa link >}} DOI](https://doi.org/10.32942/X2KK95) · [{{< fa code >}} code](https://doi.org/10.5281/zenodo.13269917) · [{{< fa database >}} data](https://doi.org/10.5281/zenodo.13269917) <br>
 
 ## Peer-reviewed publications
 
 ### 2026 
 
-Jinhui Wu, Toby D. Jackson, **Eleanor E. Jackson**, Bin Chen, Glen Reynolds, Jun Xie, Shunlin Liang, Michael J. O’Brien, Andy Hector (2026). Data update for: Monitoring tropical forest degradation and restoration with satellite remote sensing: A test using Sabah biodiversity experiment. *Advances in Ecological Research.* Volume 75. pp. 213—219 <br> [{{< fa link >}} DOI](https://doi.org/10.1016/bs.aecr.2026.10.001)
+Jinhui Wu, Toby D. Jackson, **Eleanor E. Jackson**, Bin Chen, Glen Reynolds, Jun Xie, Shunlin Liang, Michael J. O’Brien, Andy Hector (2026). Data update for: Monitoring tropical forest degradation and restoration with satellite remote sensing: A test using Sabah biodiversity experiment. *Advances in Ecological Research.* Volume 75. pp. 213—219 <br> [{{< fa file-pdf >}} PDF](https://ecoevorxiv.org/repository/view/16587/pdf/?file=/repository/object/16587/download/28647/) · [{{< fa link >}} DOI](https://doi.org/10.1016/bs.aecr.2026.10.001)
 
 The BES Data and Code Hackathon Group[^1] (2026). Data- and code-archiving in the British Ecological Society journals: present status and recommendations for future improvements. *Methods in Ecology and Evolution.*<br> [{{< fa file-pdf >}} PDF](https://besjournals.onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210x.70338?download=false) · [{{< fa link >}} DOI](http://doi.org/10.1111/2041-210x.70338) · [{{< fa code >}} code](https://doi.org/10.5281/zenodo.19737911) · [{{< fa database >}} data](https://doi.org/10.5281/zenodo.19737911) <br>
 
